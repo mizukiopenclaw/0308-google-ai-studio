@@ -1,0 +1,5 @@
+{
+  "name": "HR Team Toolkit",
+  "description": "A tool for HR professionals to manage lists of names, perform lucky draws with animations, and automatically generate team groupings.",
+  "requestFramePermissions": []
+}
